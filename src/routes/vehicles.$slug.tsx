@@ -139,7 +139,7 @@ function VehicleDetail() {
                   <div>
                     <h3 className="font-display text-xl mb-3">Key Highlights</h3>
                     <div className="flex flex-wrap gap-2">
-                      {vehicle.highlights.map((h) => <Badge key={h} variant="secondary" className="px-3 py-1">{h}</Badge>)}
+                      {vehicle.highlights.map((h: string) => <Badge key={h} variant="secondary" className="px-3 py-1">{h}</Badge>)}
                     </div>
                   </div>
                 )}
@@ -168,7 +168,7 @@ function VehicleDetail() {
               </TabsContent>
               <TabsContent value="features" className="mt-6">
                 <div className="grid sm:grid-cols-2 gap-2">
-                  {vehicle.features.map((f) => (
+                  {vehicle.features.map((f: string) => (
                     <div key={f} className="flex items-center gap-2 text-sm py-1.5">
                       <ShieldCheck className="h-4 w-4 text-gold shrink-0" /> {f}
                     </div>
@@ -178,7 +178,7 @@ function VehicleDetail() {
                   <div className="mt-6">
                     <h4 className="font-semibold mb-2">Accessories included</h4>
                     <div className="flex flex-wrap gap-2">
-                      {vehicle.accessories.map((a) => <Badge key={a} variant="outline">{a}</Badge>)}
+                      {vehicle.accessories.map((a: string) => <Badge key={a} variant="outline">{a}</Badge>)}
                     </div>
                   </div>
                 )}
