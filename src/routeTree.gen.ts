@@ -9,11 +9,17 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as WishlistRouteImport } from './routes/wishlist'
 import { Route as VehiclesRouteImport } from './routes/vehicles'
 import { Route as SellRouteImport } from './routes/sell'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as VehiclesSlugRouteImport } from './routes/vehicles.$slug'
 
+const WishlistRoute = WishlistRouteImport.update({
+  id: '/wishlist',
+  path: '/wishlist',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const VehiclesRoute = VehiclesRouteImport.update({
   id: '/vehicles',
   path: '/vehicles',
@@ -39,12 +45,14 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/sell': typeof SellRoute
   '/vehicles': typeof VehiclesRouteWithChildren
+  '/wishlist': typeof WishlistRoute
   '/vehicles/$slug': typeof VehiclesSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/sell': typeof SellRoute
   '/vehicles': typeof VehiclesRouteWithChildren
+  '/wishlist': typeof WishlistRoute
   '/vehicles/$slug': typeof VehiclesSlugRoute
 }
 export interface FileRoutesById {
@@ -52,24 +60,33 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/sell': typeof SellRoute
   '/vehicles': typeof VehiclesRouteWithChildren
+  '/wishlist': typeof WishlistRoute
   '/vehicles/$slug': typeof VehiclesSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/sell' | '/vehicles' | '/vehicles/$slug'
+  fullPaths: '/' | '/sell' | '/vehicles' | '/wishlist' | '/vehicles/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/sell' | '/vehicles' | '/vehicles/$slug'
-  id: '__root__' | '/' | '/sell' | '/vehicles' | '/vehicles/$slug'
+  to: '/' | '/sell' | '/vehicles' | '/wishlist' | '/vehicles/$slug'
+  id: '__root__' | '/' | '/sell' | '/vehicles' | '/wishlist' | '/vehicles/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   SellRoute: typeof SellRoute
   VehiclesRoute: typeof VehiclesRouteWithChildren
+  WishlistRoute: typeof WishlistRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/wishlist': {
+      id: '/wishlist'
+      path: '/wishlist'
+      fullPath: '/wishlist'
+      preLoaderRoute: typeof WishlistRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/vehicles': {
       id: '/vehicles'
       path: '/vehicles'
@@ -117,6 +134,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   SellRoute: SellRoute,
   VehiclesRoute: VehiclesRouteWithChildren,
+  WishlistRoute: WishlistRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
