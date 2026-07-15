@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as WishlistRouteImport } from './routes/wishlist'
 import { Route as VehiclesRouteImport } from './routes/vehicles'
 import { Route as SellRouteImport } from './routes/sell'
+import { Route as OffersRouteImport } from './routes/offers'
 import { Route as CompareRouteImport } from './routes/compare'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as VehiclesSlugRouteImport } from './routes/vehicles.$slug'
@@ -29,6 +30,11 @@ const VehiclesRoute = VehiclesRouteImport.update({
 const SellRoute = SellRouteImport.update({
   id: '/sell',
   path: '/sell',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OffersRoute = OffersRouteImport.update({
+  id: '/offers',
+  path: '/offers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CompareRoute = CompareRouteImport.update({
@@ -50,6 +56,7 @@ const VehiclesSlugRoute = VehiclesSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/compare': typeof CompareRoute
+  '/offers': typeof OffersRoute
   '/sell': typeof SellRoute
   '/vehicles': typeof VehiclesRouteWithChildren
   '/wishlist': typeof WishlistRoute
@@ -58,6 +65,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/compare': typeof CompareRoute
+  '/offers': typeof OffersRoute
   '/sell': typeof SellRoute
   '/vehicles': typeof VehiclesRouteWithChildren
   '/wishlist': typeof WishlistRoute
@@ -67,6 +75,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/compare': typeof CompareRoute
+  '/offers': typeof OffersRoute
   '/sell': typeof SellRoute
   '/vehicles': typeof VehiclesRouteWithChildren
   '/wishlist': typeof WishlistRoute
@@ -77,16 +86,25 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/compare'
+    | '/offers'
     | '/sell'
     | '/vehicles'
     | '/wishlist'
     | '/vehicles/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/compare' | '/sell' | '/vehicles' | '/wishlist' | '/vehicles/$slug'
+  to:
+    | '/'
+    | '/compare'
+    | '/offers'
+    | '/sell'
+    | '/vehicles'
+    | '/wishlist'
+    | '/vehicles/$slug'
   id:
     | '__root__'
     | '/'
     | '/compare'
+    | '/offers'
     | '/sell'
     | '/vehicles'
     | '/wishlist'
@@ -96,6 +114,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CompareRoute: typeof CompareRoute
+  OffersRoute: typeof OffersRoute
   SellRoute: typeof SellRoute
   VehiclesRoute: typeof VehiclesRouteWithChildren
   WishlistRoute: typeof WishlistRoute
@@ -122,6 +141,13 @@ declare module '@tanstack/react-router' {
       path: '/sell'
       fullPath: '/sell'
       preLoaderRoute: typeof SellRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/offers': {
+      id: '/offers'
+      path: '/offers'
+      fullPath: '/offers'
+      preLoaderRoute: typeof OffersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/compare': {
@@ -163,6 +189,7 @@ const VehiclesRouteWithChildren = VehiclesRoute._addFileChildren(
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CompareRoute: CompareRoute,
+  OffersRoute: OffersRoute,
   SellRoute: SellRoute,
   VehiclesRoute: VehiclesRouteWithChildren,
   WishlistRoute: WishlistRoute,
