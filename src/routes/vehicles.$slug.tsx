@@ -29,7 +29,7 @@ export const Route = createFileRoute("/vehicles/$slug")({
   head: ({ loaderData }) => ({
     meta: loaderData
       ? [
-          { title: `${loaderData.vehicle.brand} ${loaderData.vehicle.model} ${loaderData.vehicle.manufacturingYear} — Sunshine Cars` },
+          { title: `${loaderData.vehicle.brand} ${loaderData.vehicle.model} ${loaderData.vehicle.manufacturingYear} — 4K Cars` },
           { name: "description", content: loaderData.vehicle.description.slice(0, 155) },
           { property: "og:image", content: loaderData.vehicle.images[0] },
         ]
@@ -78,7 +78,7 @@ function VehicleDetail() {
     } catch { /* ignore */ }
   };
   const whatsapp = () => {
-    const text = encodeURIComponent(`Hi, I'm interested in the ${vehicle.brand} ${vehicle.model} ${vehicle.variant} (${formatPrice(vehicle.price)}) listed on Sunshine Cars.`);
+    const text = encodeURIComponent(`Hi, I'm interested in the ${vehicle.brand} ${vehicle.model} ${vehicle.variant} (${formatPrice(vehicle.price)}) listed on 4K Cars.`);
     window.open(`https://wa.me/919999999999?text=${text}`, "_blank");
   };
   const print = () => window.print();

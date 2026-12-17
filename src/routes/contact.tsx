@@ -10,7 +10,7 @@ import { useState } from "react";
 import { api } from "@/lib/api";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({ meta: [{ title: "Contact — Sunshine Cars" }, { name: "description", content: "Get in touch with Sunshine Cars. Visit our showrooms, call, WhatsApp or send a message." }] }),
+  head: () => ({ meta: [{ title: "Contact — 4K Cars" }, { name: "description", content: "Get in touch with 4K Cars. Visit our showrooms, call, WhatsApp or send a message." }] }),
   component: ContactPage,
 });
 
@@ -54,8 +54,8 @@ function ContactPage() {
             <div className="grid gap-5">
               <ContactRow icon={Phone} label="Call us" value="+91 99999 99999" href="tel:+919999999999" />
               <ContactRow icon={MessageCircle} label="WhatsApp" value="+91 99999 99999" href="https://wa.me/919999999999" />
-              <ContactRow icon={Mail} label="Email" value="hello@sunshinecars.in" href="mailto:hello@sunshinecars.in" />
-              <ContactRow icon={MapPin} label="Address" value="Sunshine Showroom, Andheri West, Mumbai 400058" />
+              <ContactRow icon={Mail} label="Email" value="info@4Kcars.in" href="mailto:info@4Kcars.in" />
+              <ContactRow icon={MapPin} label="Address" value="4K Cars,Kanteshwar Road, Nizamabad 503001" />
               <ContactRow icon={Clock} label="Hours" value="Mon – Sun · 10:00 AM to 8:30 PM" />
             </div>
             <div className="flex gap-2 mt-6 pt-6 border-t">

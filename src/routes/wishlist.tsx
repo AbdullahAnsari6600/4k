@@ -7,7 +7,7 @@ import { api } from "@/lib/api";
 import { useWishlist } from "@/lib/store";
 
 export const Route = createFileRoute("/wishlist")({
-  head: () => ({ meta: [{ title: "Your Wishlist — Sunshine Cars" }] }),
+  head: () => ({ meta: [{ title: "Your Wishlist — 4K Cars" }] }),
   component: WishlistPage,
 });
 

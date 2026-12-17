@@ -8,7 +8,7 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-2 mb-4">
             <div className="h-9 w-9 rounded-full gold-gradient grid place-items-center text-charcoal font-bold">S</div>
-            <div className="font-display text-xl text-white">Sunshine Cars</div>
+            <div className="font-display text-xl text-white">4K Cars</div>
           </div>
           <p className="text-sm leading-relaxed">
             India's most trusted destination for certified pre-owned luxury and family cars.
@@ -36,9 +36,9 @@ export function Footer() {
         <div>
           <div className="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Reach Us</div>
           <ul className="space-y-3 text-sm">
-            <li className="flex gap-3"><MapPin className="h-4 w-4 mt-0.5 text-gold shrink-0" /> Sunshine Showroom, Andheri West, Mumbai 400058</li>
+            <li className="flex gap-3"><MapPin className="h-4 w-4 mt-0.5 text-gold shrink-0" /> 4K Cars,Kanteshwar Road,Nizamabad 503001</li>
             <li className="flex gap-3"><Phone className="h-4 w-4 mt-0.5 text-gold shrink-0" /> +91 99999 99999</li>
-            <li className="flex gap-3"><Mail className="h-4 w-4 mt-0.5 text-gold shrink-0" /> hello@sunshinecars.in</li>
+            <li className="flex gap-3"><Mail className="h-4 w-4 mt-0.5 text-gold shrink-0" /> info@4kcars.in</li>
           </ul>
           <div className="flex gap-3 mt-5">
             <a href="#" aria-label="Facebook" className="h-9 w-9 rounded-full border border-white/20 grid place-items-center hover:bg-gold hover:text-charcoal hover:border-gold transition"><Facebook className="h-4 w-4" /></a>
@@ -49,7 +49,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="container-x py-5 text-xs text-white/50 flex flex-wrap justify-between gap-3">
-          <div>© {new Date().getFullYear()} Sunshine Cars. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} 4K Cars. All rights reserved.</div>
           <div className="flex gap-4">
             <a href="#" className="hover:text-gold">Privacy Policy</a>
             <a href="#" className="hover:text-gold">Terms &amp; Conditions</a>

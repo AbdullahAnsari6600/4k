@@ -7,7 +7,7 @@ import { api, formatKm, formatPrice } from "@/lib/api";
 import { useCompare } from "@/lib/store";
 
 export const Route = createFileRoute("/compare")({
-  head: () => ({ meta: [{ title: "Compare Cars — Sunshine Cars" }] }),
+  head: () => ({ meta: [{ title: "Compare Cars — 4K Cars" }] }),
   component: ComparePage,
 });
 

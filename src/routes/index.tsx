@@ -52,16 +52,16 @@ function Home() {
       {/* HERO */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
-          <img
-            src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=2000&q=80"
-            alt=""
-            className="h-full w-full object-cover"
-          />
+        <img
+  src="/bg.webp"
+  alt="Premium pre-owned car"
+  className="h-full w-full object-cover"
+/>
           <div className="absolute inset-0 hero-overlay" />
         </div>
         <div className="relative container-x pt-24 pb-32 md:pt-32 md:pb-40 text-white">
           <div className="max-w-3xl animate-fade-up">
-            <div className="text-xs font-semibold uppercase tracking-[0.3em] text-gold mb-4">Sunshine Cars · Est. 2004</div>
+            <div className="text-xs font-semibold uppercase tracking-[0.3em] text-gold mb-4">4K Cars · Est. 2004</div>
             <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold leading-[1.05]">
               Certified Pre-Owned. <br />
               <span className="text-gold-gradient">Uncompromised Luxury.</span>
@@ -168,8 +168,8 @@ function Home() {
       {/* Why Choose */}
       <section className="container-x py-16">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <div className="text-xs font-semibold uppercase tracking-[0.25em] text-gold mb-2">The Sunshine Promise</div>
-          <h2 className="font-display text-3xl md:text-4xl font-bold">Why Choose Sunshine Cars</h2>
+          <div className="text-xs font-semibold uppercase tracking-[0.25em] text-gold mb-2">The 4K Promise</div>
+          <h2 className="font-display text-3xl md:text-4xl font-bold">Why Choose 4K Cars</h2>
         </div>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {[
@@ -241,7 +241,7 @@ function Home() {
       <Section eyebrow="What Our Customers Say" title="Loved by Thousands">
         <div className="grid gap-6 md:grid-cols-3">
           {[
-            { name: "Ananya Reddy", city: "Hyderabad", stars: 5, text: "Bought my BMW X5 from Sunshine — the entire process was transparent and hassle-free. Highly recommended!" },
+            { name: "Ananya Reddy", city: "Hyderabad", stars: 5, text: "Bought my BMW X5 from 4K Cars — the entire process was transparent and hassle-free. Highly recommended!" },
             { name: "Rohan Kapoor", city: "Delhi", stars: 5, text: "The certification and warranty gave me total peace of mind. Best pre-owned experience I've had." },
             { name: "Sneha Iyer", city: "Bangalore", stars: 5, text: "Sold my old Honda City in just 2 hours. Fair price, instant payment. Fantastic service." },
           ].map((t) => (

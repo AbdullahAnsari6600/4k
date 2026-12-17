@@ -22,7 +22,7 @@ import type { Inquiry, SellRequest, Vehicle } from "@/lib/types";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/admin")({
-  head: () => ({ meta: [{ title: "Admin Portal — Sunshine Cars" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "Admin Portal — 4K Cars" }, { name: "robots", content: "noindex" }] }),
   component: AdminPage,
 });
 
@@ -45,7 +45,7 @@ function AdminPage() {
         <Link to="/" className="flex items-center gap-2 mb-8 px-2">
           <div className="h-9 w-9 rounded-full gold-gradient grid place-items-center text-charcoal font-bold">S</div>
           <div>
-            <div className="font-display font-bold text-white">Sunshine</div>
+            <div className="font-display font-bold text-white">4K</div>
             <div className="text-[10px] uppercase tracking-widest text-gold">Admin</div>
           </div>
         </Link>
@@ -329,7 +329,7 @@ function VehicleFormDialog({ vehicle, onClose, onSaved }: { vehicle?: Vehicle; o
         registrationState: "Maharashtra", insuranceValidity: "N/A", fitnessCertificate: "Valid",
         rcStatus: "Original", serviceHistory: "Available", numberOfKeys: 2,
         accidentHistory: "No accidents", loanStatus: "Loan-free", rtoDetails: "MH-01",
-        location: "Sunshine Showroom", city: "Mumbai", state: "Maharashtra",
+        location: "4K Showroom", city: "Nizamabad", state: "Telangana",
         status: "available", featured: false, certified: false, warranty: false,
         recentlyAdded: true, hotDeal: false,
         images: [f.image], interiorImages: [], exteriorImages: [], videos: [],

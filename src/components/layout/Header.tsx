@@ -23,13 +23,16 @@ export function Header() {
     <header className="sticky top-0 z-40 glass border-b border-border/60">
       <div className="container-x flex h-16 items-center justify-between gap-4">
         <Link to="/" className="flex items-center gap-2 group">
-          <div className="h-9 w-9 rounded-full gold-gradient grid place-items-center text-charcoal font-bold shadow-gold">
-            S
-          </div>
+          
           <div className="leading-tight">
-            <div className="font-display text-lg font-bold tracking-tight">Sunshine Cars</div>
-            <div className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Certified Pre-Owned</div>
-          </div>
+  <div className="font-display text-lg tracking-tight">
+    <span className="font-extrabold">4K</span>
+    <span className="font-semibold"> Cars</span>
+  </div>
+  <div className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
+    Certified Pre-Owned
+  </div>
+</div>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">

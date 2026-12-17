@@ -27,7 +27,7 @@ const searchSchema = z.object({
 
 export const Route = createFileRoute("/vehicles")({
   validateSearch: searchSchema,
-  head: () => ({ meta: [{ title: "Browse Cars — Sunshine Cars" }, { name: "description", content: "Explore certified pre-owned cars across all top brands. Filter by budget, fuel, body type, and more." }] }),
+  head: () => ({ meta: [{ title: "Browse Cars — 4K Cars" }, { name: "description", content: "Explore certified pre-owned cars across all top brands. Filter by budget, fuel, body type, and more." }] }),
   component: VehiclesPage,
 });
 

@@ -15,7 +15,7 @@ import { toast } from "sonner";
 import { useState } from "react";
 
 export const Route = createFileRoute("/sell")({
-  head: () => ({ meta: [{ title: "Sell Your Car — Sunshine Cars" }, { name: "description", content: "Get a free instant valuation and same-day payment for your used car with Sunshine Cars." }] }),
+  head: () => ({ meta: [{ title: "Sell Your Car — 4K Cars" }, { name: "description", content: "Get a free instant valuation and same-day payment for your used car with 4K Cars." }] }),
   component: SellPage,
 });
 
@@ -181,7 +181,7 @@ function SellPage() {
           <div className="lg:sticky lg:top-24 space-y-4">
             <Card className="p-6 gold-gradient text-charcoal shadow-gold border-0">
               <Sparkles className="h-6 w-6 mb-2" />
-              <div className="font-display text-xl font-bold">Why Sunshine?</div>
+              <div className="font-display text-xl font-bold">Why 4K?</div>
               <ul className="mt-3 space-y-2 text-sm">
                 <li>✓ Fair, transparent pricing</li>
                 <li>✓ Free home inspection</li>

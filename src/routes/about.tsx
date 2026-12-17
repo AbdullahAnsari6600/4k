@@ -3,7 +3,7 @@ import { Award, Users, Heart, Sparkles } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({ meta: [{ title: "About — Sunshine Cars" }, { name: "description", content: "Sunshine Cars is India's premier certified pre-owned car destination since 2004. Learn our story, mission and values." }] }),
+  head: () => ({ meta: [{ title: "About — 4K Cars" }, { name: "description", content: "4K Cars is India's premier certified pre-owned car destination since 2004. Learn our story, mission and values." }] }),
   component: AboutPage,
 });
 
@@ -26,7 +26,7 @@ function AboutPage() {
           <div className="text-xs font-semibold uppercase tracking-[0.25em] text-gold mb-3">Our Story</div>
           <h2 className="font-display text-3xl md:text-4xl font-bold">From a single showroom to India's most-loved pre-owned brand.</h2>
           <p className="text-muted-foreground mt-4 leading-relaxed">
-            Founded in 2004 in Mumbai, Sunshine Cars started with a simple belief: buying a used car should feel as reassuring as buying a new one.
+            Founded in 2004 in Mumbai, 4K Cars started with a simple belief: buying a used car should feel as reassuring as buying a new one.
             Twenty years later, we've delivered over 15,000 certified vehicles to families, professionals and enthusiasts across India — each one backed
             by our 200-point inspection and industry-leading warranty.
           </p>
@@ -60,7 +60,7 @@ function AboutPage() {
       <section className="container-x pb-20">
         <div className="text-center mb-10">
           <div className="text-xs font-semibold uppercase tracking-[0.25em] text-gold mb-2">Our Showrooms</div>
-          <h2 className="font-display text-3xl font-bold">Experience Sunshine, in person</h2>
+          <h2 className="font-display text-3xl font-bold">Experience 4K, in person</h2>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
           {[
